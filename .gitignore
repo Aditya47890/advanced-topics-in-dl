@@ -1,0 +1,35 @@
+# Virtual environments
+.venv/
+venv/
+env/
+**/.venv/
+
+# Python bytecode & packaging artifacts
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+**/*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Large datasets & archives (exceeding GitHub 100 MB limit)
+/tut02/data/
+*.tgz
+*.tar.gz
+
+# Local tool metadata & training runs
+.licenses/
+**/.licenses/
+runs/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.tmp

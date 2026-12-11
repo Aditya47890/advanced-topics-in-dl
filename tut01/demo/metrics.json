@@ -1,0 +1,47 @@
+{
+  "hardware": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "pytorch_version": "2.6.0+cu124",
+  "cuda_available": true,
+  "results": [
+    {
+      "model": "YOLOv10-N",
+      "weight_file": "yolov10n.pt",
+      "device": "cuda:0",
+      "num_frames": 120,
+      "mean_latency_ms": 40.05,
+      "median_latency_ms": 36.67,
+      "p95_latency_ms": 62.45,
+      "mean_fps": 24.97,
+      "avg_detections_per_frame": 5.22,
+      "class_detection_totals": {
+        "person": 490,
+        "bus": 124,
+        "train": 5,
+        "banana": 3,
+        "car": 1,
+        "backpack": 3,
+        "tie": 1
+      },
+      "output_video": "demo\\output_yolov10n_dynamic.mp4"
+    },
+    {
+      "model": "YOLOv10-S",
+      "weight_file": "yolov10s.pt",
+      "device": "cuda:0",
+      "num_frames": 120,
+      "mean_latency_ms": 31.78,
+      "median_latency_ms": 31.15,
+      "p95_latency_ms": 36.91,
+      "mean_fps": 31.47,
+      "avg_detections_per_frame": 5.44,
+      "class_detection_totals": {
+        "person": 513,
+        "bus": 114,
+        "truck": 15,
+        "tie": 9,
+        "handbag": 2
+      },
+      "output_video": "demo\\output_yolov10s_dynamic.mp4"
+    }
+  ]
+}
